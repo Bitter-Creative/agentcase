@@ -1,0 +1,7 @@
+# Agentcase workspace marker. The installer wrote this file.
+# Updates and removal find this workspace through it, whatever
+# the folder is called and wherever it is. Do not delete it, and change it
+# only through your agent ("I moved my workspace").
+kit_version: <KIT_VERSION>
+workspace_name: <WORKSPACE_NAME>
+installed: <YYYY-MM-DD>

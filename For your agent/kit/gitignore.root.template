@@ -1,0 +1,70 @@
+# Workspace .gitignore. The workspace is one repository.
+# Text is tracked: policy, context, skills, projects with their memory, HTML and code.
+# Media and binaries, inputs, the archive, scratch folders and secrets stay out.
+
+# Folders kept out of the repository
+/_ARCHIVE/
+/_INPUTS/
+.tmp/
+tmp/
+node_modules/
+__pycache__/
+.venv/
+.claude/settings.local.json
+
+# System files
+.DS_Store
+Icon?
+*.log
+
+# Media and binaries
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.avif
+*.bmp
+*.tif
+*.tiff
+*.heic
+*.psd
+*.ai
+*.sketch
+*.fig
+*.blend
+*.mp4
+*.mov
+*.m4v
+*.avi
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.pdf
+*.zip
+*.rar
+*.7z
+*.dmg
+*.numbers
+*.xlsx
+*.xls
+*.docx
+*.doc
+*.pptx
+*.ppt
+*.pages
+*.key
+*.exe
+*.dll
+
+# Secrets (never version credentials)
+.env
+.env.*
+!.env.example
+*.pem
+client_secret*.json
+token_*.json
+credentials*.json

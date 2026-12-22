@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Project Protocol"
+  short_description: "Run structured AGENTS projects"
+  default_prompt: "Set this up as a structured project: [project name]."
